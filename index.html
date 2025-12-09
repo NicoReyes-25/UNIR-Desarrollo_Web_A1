@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/banner1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!--Header Login-->
+<header class="header">
+    <div class="cabecera">
+        <div class="perfil-login">
+            <img src="" class="fa-solid fa-user" id="user-img" alt="">
+            <span class="user-name">Nicoreyes</span>
+        </div>
+    </div>
+    <div class="header__actions">
+
+        <!--        ICONO FAVORITOS-->
+        <button class="action-fav" id = "btn-favs">
+            <i class="fas fa-heart"></i>
+            <span class="badge hidden" id="badge-fav">0</span>
+        </button>
+        <!--        ICONO CARRITO-->
+        <button class="action-car" id = "btn-cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="badge hidden" id="badge-cart">0</span>
+        </button>
+    </div>
+</header>
+<!--Termina Header y Login-->
+
+<!--Banner imagen y buscador-->
+<div class="banner-container">
+    <img src="imagenes/biblioteca2.jpg" alt="imagen de fondo" class="banner-img">
+    <div class="banner-overlay"></div>
+
+    <div class="banner-title">
+        <h2>Biblioteca</h2>
+        <h3>Jose Maria Morelos</h3>
+
+<!--        Buscador-->
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar..." class="search-input">
+        </div>
+<!--        Termina Buscador-->
+
+<!--        Filtro Necesario para Buscador-->
+        <div class="filters">
+            <button class="filter-btn filter-btn--active" data-cat="all"></button>
+        </div>
+<!--        Termina filtro para buscador-->
+
+    </div>
+</div>
+<!--Termina imagen titulo y buscador-->
+
+<!--Inicia Seccion 1 Titulos-->
+<section class="banner1">
+<h4 class="titulo-banner1">Explora nuestra selección de libros</h4>
+
+    <main>
+        <div id="loader" class="catalogo">
+            <div class="loader"><i class="fas fa-spinner fa-spin"></i>Cargando libros...</div>
+        </div>
+        <div id="catalogo" class="catalogo hidden">
+        </div>
+    </main>
+<!--    Termina Seccion 1-->
+
+    <!--Carrito -->
+    <aside class="cart-modal" id = "cart-modal">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h2>Tu Pedido</h2>
+            <button onclick="toggleCart()" style=" background:none; border:none; font-size:1.5rem ;cursor:pointer ;">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+                    <p style="color: rgb(128,128,128); text-align: center;margin-top: 50px;">El carrito esta vacio</p>
+        </div>
+        <div class="cart-total">
+            Total: <span id="cart-total-price">$0.00</span>
+        </div>
+        <button class="producto__btn" id="btn-checkout">Finalizar Compra</button>
+    </aside>
+    <div id="toast" class="toast">Mensaje de notificación</div>
+</section>
+
+<!--FOTTER-->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-row">
+            <div class="footer-link">
+                <h4>Biblioteca Jose Maria Morelos</h4>
+                <ul>
+                    <li class="text-ob">Un espacio dedicado al conocimiento.
+                        la cultura y el aprendizaje para toda la comundad <li>
+                </ul>
+            </div>
+            <div class="footer-link">
+                <h4>Horarios</h4>
+                <ul>
+                    <li><i class="fa-regular fa-clock" ></i> Lunes a Viernes <p class="horario-text">9:00 - 20:00</p><li>
+                    <li><i class="fa-regular fa-clock" ></i> Sábados <p class="horario-text">10:00 - 18:00</p> <li>
+                    <li><i class="fa-regular fa-clock" ></i> Domingos <p class="horario-text">Cerrado</p><li>
+                </ul>
+            </div>
+            <div class="footer-link">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Calle.Heroes de la independencia #2 ,col.Centro, Morelia, Michoacán, Mexico<li>
+                    <li><i class="fa-solid fa-phone"></i> +45 44 663 300 <li>
+                    <li><i class="fa-solid fa-envelope"></i> contact@biblioteca.com <li>
+                </ul>
+            </div>
+            <div class="footer-link">
+                <h4>Siguenos</h4>
+                <div class="social-link">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="javascript/lib.js"></script>
+</body>
+</html>
+
+
+
+

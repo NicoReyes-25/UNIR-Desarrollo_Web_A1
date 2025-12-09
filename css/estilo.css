@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background-size: cover;
+
+}
+/*Header Login, Favoritos, Carrito*/
+.header {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    z-index: 99;
+    box-shadow: 0 0 10px #000;
+    background: rgba(0, 0, 0, 0.5);
+
+}
+header #cabecera-img{
+    font-size: 30px;
+
+}
+header .cabecera{
+    color: #fff;
+    margin-left: 50px;
+    font-size: 15px;
+    font-family: arial, sans-serif;
+}
+.perfil-login {
+    /* Estilo para el contenedor */
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+#user-img{
+    color: grey;
+    margin-right: 10px;
+    font-size: 20px;
+}
+.user-name{
+    color: white;
+    margin-right: 10px;
+    font-size: 15px;
+}
+.badge{
+    top: 5px;
+    right: 30px;
+    background-color: #e67e22;
+    color: white;
+    font-size: 1rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+}
+.header__actions {
+    display: flex;
+    gap: 20px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.action-fav {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: white;
+    margin-right: 20px;
+}
+.action-car {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: white;
+    margin-right: 50px;
+}
+.action-car:hover {color: brown}
+.action-fav:hover {color: brown;}
+.hidden {display: none;}
+/*----------Termina Header-----------------*/
+
+/*Inicia Banner titulo y buscador*/
+.banner-container{
+    width: 100%;
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #232323;
+}
+.banner-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top:0;
+    left:0;
+    z-index: 1;
+}
+.banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+.banner-title{
+    width: 100%;
+    position: relative;
+    z-index: 3;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    /*padding: 20px;*/
+    text-shadow: 1px 1px 1px rgba(0,0,50,0.5);
+    /*background-color: #e74c3c;*/
+}
+/*Buscador*/
+
+.btn-banner{
+    background-color: brown;
+    display: flex;
+    text-decoration: none;
+    padding: .5em 2em;
+    color: aliceblue;
+    font-size: 1.25em;
+    margin: 1em 0;
+    border-radius: 0.5em;
+}
+
+.search-container{
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 0;
+    z-index: 4;
+
+
+}
+.search-input{
+    width: 100%;
+    max-width: 600px;
+    padding: 12px 20px;
+    border: 2px solid #ccc;
+    border-radius: 30px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #ffffff;
+}
+.search-input:focus{
+    outline: none;
+    border-color: #f4f1ea;
+    box-shadow: 3px 3px 5px rgba(230,126,34,0.5);
+}
+
+.filters {
+    display: none;
+}
+
+.filter-btn {
+    display: none;
+
+}
+
+.filter-btn--active, .filter-btn:hover {
+    display: none;
+}
+/*------Termina Buscador-------*/
+
+/*Termina Banner titulo y buscador*/
+
+/*Inicio de footer*/
+.footer{
+    background-color: #24262B;
+}
+.footer-row{
+    justify-content: center;
+    display: flex;
+}
+
+.footer-link{
+    width: 25%;
+    height: 300PX;
+    padding: 0 15px;
+}
+
+.footer-link h4{
+    font-size: 20px;
+    color:#FFFFFF;
+    margin-top: 20px;
+    font-weight: 500;
+    border-bottom: 2px solid #00C3FF;
+    padding-bottom: 1px;
+}
+
+.footer-link ul li{
+    font-size: 15px;
+    text-decoration: none;
+    color: #BBBBBB;
+    display: block;
+    margin-top: 15px;
+    transition: all .3s ease;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.horario-text{
+    color: white;
+display: flex;
+    flex-direction: column;
+    margin-top: 5px;
+    margin-left: 25px;
+}
+
+.social-link a {
+display: inline-block;
+    min-height: 40px;
+    width: 40px;
+    background-color: rgba(255,255,255,0.2);
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #FFFFFF;
+    transition: all .5s ease;
+    margin-top: 15px;
+}
